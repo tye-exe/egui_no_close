@@ -3,6 +3,7 @@ This repository shows a bug with eframe (while using Wayland) where the previous
 ## Reproduce
 
 To reproduce this build and run this project with `cargo run` while using Wayland and click on the window close button to see the issue occur.
+Compiling to X11 can be forced be unsetting the "Wayland_Display" environment variable (unset by default in flake.nix). Running the application via Xwayland produces the correct behaviour.
 
 ### Observed Behaviour
 

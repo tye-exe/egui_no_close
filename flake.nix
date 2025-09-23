@@ -49,6 +49,9 @@
                   ];
               in
               libPath;
+
+            # Unsetting this env var tricks winit into compiling for X11 rather than wayland.
+            WAYLAND_DISPLAY = "";
           };
       }
     );
