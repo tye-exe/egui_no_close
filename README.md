@@ -1,8 +1,8 @@
-This repository shows a bug with eframe where the previous window remains (and cannot be closed) until the "run_native" method is called again, upon which it is replaced. Or the application exits, which is not always desirable.
+This repository shows a bug with eframe (while using Wayland) where the previous window remains (and cannot be closed) until the "run_native" method is called again, upon which it is replaced. Or the application exits, which is not always desirable.
 
 ## Reproduce
 
-To reproduce this build and run this project with `cargo run` and click on the window close button to see the issue occur.
+To reproduce this build and run this project with `cargo run` while using Wayland and click on the window close button to see the issue occur.
 
 ### Observed Behaviour
 
@@ -16,4 +16,5 @@ There should be no eframe window open after it is closed.
 
 
 ### Addition Info
-It is not seen in this demonstration, but I know that the application update calls stop after the "x" button is pressed.
+- This bug does not occur when using X11
+- It is not seen in this demonstration, but I know that the application update calls stop after the "x" button is pressed.
